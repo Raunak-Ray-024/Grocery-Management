@@ -1,0 +1,18 @@
+[
+    {
+        "product_id": 102,
+        "product_name": "Biscuit",
+        "price": 20,
+        "quantity": 5,
+        "expiry": 2026,
+        "total_amount": 100
+    },
+    {
+        "product_id": 101,
+        "product_name": "Wheat",
+        "price": 150,
+        "quantity": 10,
+        "expiry": 2027,
+        "total_amount": 1500
+    }
+]
